@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mattress Firmness Calculator: By Weight &amp; Sleep Position</title>
+    <meta name="description" content="Free mattress firmness calculator. Enter your weight and sleep position to get your ideal firmness on the 1-10 scale, plus whether memory foam or a hybrid fits you.">
+    <link rel="canonical" href="https://www.foamvshybrid.com/firmness-calculator">
+    <meta property="og:title" content="Mattress Firmness Calculator">
+    <meta property="og:description" content="Free mattress firmness calculator. Enter your weight and sleep position to get your ideal firmness on the 1-10 scale, plus whether memory foam or a hybrid fits you.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.foamvshybrid.com/firmness-calculator">
+    <meta property="og:site_name" content="FoamVsHybrid">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231e40af'/%3E%3Ctext x='50' y='66' font-size='50' text-anchor='middle'%3E%F0%9F%92%A4%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.foamvshybrid.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Firmness Calculator",
+          "item": "https://www.foamvshybrid.com/firmness-calculator"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What firmness mattress do I need for my weight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As a rule of thumb, sleepers under 130 lbs usually prefer softer beds (about 3–5), average-weight sleepers (130–230 lbs) about 4–7 depending on position, and sleepers over 230 lbs firmer beds (about 6–8)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a 6 on the mattress firmness scale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 6 is generally called medium-firm. It is one of the most popular firmness levels and suits many back sleepers and combination sleepers of average weight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is medium-firm good for everyone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Medium-firm suits many back and combination sleepers, but lighter side sleepers often find it too firm at the shoulder, and heavier stomach sleepers may find it too soft."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are firmness ratings the same across brands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no single industry standard, so one brand's 6 can feel like another's 5 or 7. Use your calculated range to shortlist, then rely on a sleep trial."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Mattress Firmness Calculator",
+      "url": "https://www.foamvshybrid.com/firmness-calculator",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "description": "Calculates a recommended mattress firmness range from body weight, sleep position, feel preference, pain points and sleep temperature."
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+<nav class="site-nav">
+    <a href="/" class="logo">FoamVsHybrid</a>
+    <div class="links">
+        <a href="/guide">Guide</a>
+        <a href="/firmness-calculator">Firmness Calculator</a>
+        <a href="/" class="cta">Take Quiz</a>
+    </div>
+</nav>
+
+<header class="page-hero">
+    <div class="crumbs"><a href="/">Home</a> &rsaquo; Firmness Calculator</div>
+    <h1>Mattress Firmness Calculator</h1>
+    <p class="lede">Enter your weight and how you sleep. You'll get a firmness range on the 1&ndash;10 scale and whether memory foam or a hybrid suits you. Takes 30 seconds; nothing leaves your browser.</p>
+    <p class="meta">Last updated December 11, 2026 &middot; <a href="/methodology">How the calculator works</a></p>
+</header>
+
+<div class="wrap">
+    <article class="card">
+        <form class="tool" id="firmness-form" style="margin-top:0">
+            <h2>Find your firmness</h2>
+            <fieldset>
+                <legend>Your body weight</legend>
+                <div class="weight-row">
+                    <input type="number" id="weight" min="50" max="700" step="1" placeholder="e.g. 180" inputmode="numeric" aria-label="Body weight">
+                    <div class="unit-toggle" role="radiogroup" aria-label="Weight unit">
+                        <label><input type="radio" name="unit" value="lb" checked> lbs</label>
+                        <label><input type="radio" name="unit" value="kg"> kg</label>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Main sleep position</legend>
+                <div class="opts">
+                    <label><input type="radio" name="position" value="side"> Side</label>
+                    <label><input type="radio" name="position" value="back"> Back</label>
+                    <label><input type="radio" name="position" value="stomach"> Stomach</label>
+                    <label><input type="radio" name="position" value="combo"> Combination</label>
+                </div>
+            </fieldset>
+            <div class="calc-grid">
+                <fieldset>
+                    <legend>Feel you prefer</legend>
+                    <div class="opts">
+                        <label><input type="radio" name="feel" value="soft"> Sink in</label>
+                        <label><input type="radio" name="feel" value="none" checked> No preference</label>
+                        <label><input type="radio" name="feel" value="firm"> On top</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Any recurring pain?</legend>
+                    <div class="opts">
+                        <label><input type="radio" name="pain" value="none" checked> None</label>
+                        <label><input type="radio" name="pain" value="shoulder"> Shoulder / hip</label>
+                        <label><input type="radio" name="pain" value="back"> Lower back</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Sleep temperature</legend>
+                    <div class="opts">
+                        <label><input type="radio" name="temp" value="hot"> Hot</label>
+                        <label><input type="radio" name="temp" value="neutral" checked> Neutral</label>
+                        <label><input type="radio" name="temp" value="cold"> Cold</label>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Bed partner?</legend>
+                    <div class="opts">
+                        <label><input type="radio" name="partner" value="none" checked> Sleep alone</label>
+                        <label><input type="radio" name="partner" value="ok"> Yes</label>
+                        <label><input type="radio" name="partner" value="light"> Yes, wakes me</label>
+                    </div>
+                </fieldset>
+            </div>
+            <button type="submit" class="btn">Calculate my firmness</button>
+            <p class="form-error" id="calc-error"></p>
+
+            <div class="result" id="calc-result" aria-live="polite">
+                <p style="margin-bottom:4px;color:var(--secondary);font-weight:700">Your recommended firmness</p>
+                <div class="big-number" id="r-number"></div>
+                <p id="r-label" style="font-weight:700;color:var(--primary);margin-bottom:6px"></p>
+                <div class="gauge">
+                    <div class="gauge-bar"><div class="gauge-range" id="r-range"></div></div>
+                    <div class="gauge-scale"><span>1 Soft</span><span>5 Medium</span><span>10 Firm</span></div>
+                </div>
+                <h3 id="r-type"></h3>
+                <p id="r-why"></p>
+                <ul id="r-tips"></ul>
+                <p id="r-link"></p>
+            </div>
+        </form>
+
+        <div class="answer-box">
+            <span class="label">How to read the result</span>
+            <p>Firmness is shown on the common <strong>1&ndash;10 scale</strong> (1 = very soft, 10 = very firm). Brands don't use identical scales, so treat the range as a target: if a brand calls a bed "medium-firm" and rates it 6.5, that is inside a 6&ndash;7 range. Most mattresses sold online fall between 4 and 8.</p>
+        </div>
+
+        <h2>Firmness chart by weight and sleep position</h2>
+        <p>These are the starting ranges the calculator uses before adjusting for your preferences and pain points.</p>
+        <div class="table-scroll">
+        <table class="cmp">
+            <thead><tr><th>Sleep position</th><th>Under 130 lbs</th><th>130&ndash;230 lbs</th><th>230&ndash;300 lbs</th><th>Over 300 lbs</th></tr></thead>
+            <tbody>
+                <tr><td>Side</td><td>3&ndash;4</td><td>4&ndash;5</td><td>5&ndash;6</td><td>6&ndash;7</td></tr>
+                <tr><td>Back</td><td>5&ndash;6</td><td>6&ndash;7</td><td>7&ndash;8</td><td>7&ndash;8</td></tr>
+                <tr><td>Stomach</td><td>6&ndash;7</td><td>7&ndash;8</td><td>8&ndash;9</td><td>8&ndash;9</td></tr>
+                <tr><td>Combination</td><td>4&ndash;5</td><td>5&ndash;6</td><td>6&ndash;7</td><td>7&ndash;8</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h2>Why weight and position matter</h2>
+        <p><strong>Weight</strong> changes how firm a bed feels. Heavier bodies compress the comfort layers further, so the same mattress feels softer to a 250 lb sleeper than to a 120 lb sleeper. That's why the calculator moves heavier sleepers up the scale.</p>
+        <p><strong>Position</strong> changes where pressure lands. Side sleepers put their weight on the shoulder and hip, so they need softer top layers. Stomach sleepers need firm support to keep the hips from sagging and arching the lower back. Back sleepers sit in between.</p>
+        <p><strong>Pain</strong> fine-tunes the result. Shoulder and hip pain usually means the surface is too firm at those points. For lower back pain, research favors medium-firm mattresses over very firm ones, so the calculator pulls the result toward about 6. See <a href="/memory-foam-vs-hybrid-back-pain">our back pain guide</a> for the studies.</p>
+
+        <h2>Memory foam or hybrid at your firmness?</h2>
+        <p>Any firmness level is available in both types, so the calculator also looks at heat, weight, position and your partner to suggest a construction. Hot sleepers and people over 230 lbs lean hybrid; side sleepers who want deep cushioning and light sleepers who share a bed lean memory foam. Our <a href="/">7-question quiz</a> goes into this in more depth.</p>
+
+        <div class="note"><p><strong>This is a starting point, not a prescription.</strong> Comfort is personal, and firmness labels vary by brand. Use the result to narrow your shortlist, then rely on a sleep trial. If you have a medical condition, ask your doctor or physical therapist.</p></div>
+
+        <section class="faq">
+            <h2>Frequently Asked Questions</h2>
+            <h3>What firmness mattress do I need for my weight?</h3>
+            <p>As a rule of thumb, sleepers under 130 lbs usually prefer softer beds (about 3&ndash;5), average-weight sleepers (130&ndash;230 lbs) about 4&ndash;7 depending on position, and sleepers over 230 lbs firmer beds (about 6&ndash;8).</p>
+            <h3>What is a 6 on the mattress firmness scale?</h3>
+            <p>A 6 is generally called medium-firm. It is one of the most popular firmness levels and suits many back sleepers and combination sleepers of average weight.</p>
+            <h3>Is medium-firm good for everyone?</h3>
+            <p>No. Medium-firm suits many back and combination sleepers, but lighter side sleepers often find it too firm at the shoulder, and heavier stomach sleepers may find it too soft.</p>
+            <h3>Are firmness ratings the same across brands?</h3>
+            <p>No. There is no single industry standard, so one brand's 6 can feel like another's 5 or 7. Use your calculated range to shortlist, then rely on a sleep trial.</p>
+        </section>
+
+        <h2>Keep reading</h2>
+        <div class="related">
+            <a href="/memory-foam-vs-hybrid-side-sleepers">Foam vs Hybrid for Side Sleepers<span>Shoulder and hip pressure relief</span></a>
+            <a href="/memory-foam-vs-hybrid-heavy-people">Foam vs Hybrid for Heavy People<span>Support and durability above 230 lbs</span></a>
+            <a href="/memory-foam-vs-hybrid-back-pain">Foam vs Hybrid for Back Pain<span>What the research says about firmness</span></a>
+            <a href="/memory-foam-vs-hybrid-hot-sleepers">Foam vs Hybrid for Hot Sleepers<span>Why coils sleep cooler, and what else matters</span></a>
+        </div>
+    </article>
+</div>
+
+<footer class="site-footer">
+    <div class="cols">
+        <div>
+            <h4>Tools</h4>
+            <a href="/">Memory Foam vs Hybrid Quiz</a>
+            <a href="/firmness-calculator">Mattress Firmness Calculator</a>
+        </div>
+        <div>
+            <h4>Foam vs Hybrid for&hellip;</h4>
+            <a href="/memory-foam-vs-hybrid-side-sleepers">Side Sleepers</a>
+            <a href="/memory-foam-vs-hybrid-heavy-people">Heavy People</a>
+            <a href="/memory-foam-vs-hybrid-back-pain">Back Pain</a>
+            <a href="/memory-foam-vs-hybrid-hot-sleepers">Hot Sleepers</a>
+        </div>
+        <div>
+            <h4>Learn</h4>
+            <a href="/guide">Complete Guide</a>
+            <a href="/methodology">How Our Tools Work</a>
+            <a href="/about">About</a>
+        </div>
+        <div>
+            <h4>Legal</h4>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms &amp; Conditions</a>
+        </div>
+    </div>
+    <p class="copy">&copy; 2026 FoamVsHybrid.com. Independent, no brand sponsorships.</p>
+</footer>
+<script>
+(function () {
+  var form = document.getElementById('firmness-form');
+  var LABELS = [[3.5, 'Soft'], [4.5, 'Medium-soft'], [5.5, 'Medium'], [7, 'Medium-firm'], [8.6, 'Firm'], [11, 'Extra-firm']];
+  var BASE = { side: 4.5, back: 6, stomach: 7, combo: 5.5 };
+  var PAGE = {
+    side: ['/memory-foam-vs-hybrid-side-sleepers', 'foam vs hybrid for side sleepers'],
+    heavy: ['/memory-foam-vs-hybrid-heavy-people', 'foam vs hybrid for heavy people'],
+    back: ['/memory-foam-vs-hybrid-back-pain', 'foam vs hybrid for back pain'],
+    hot: ['/memory-foam-vs-hybrid-hot-sleepers', 'foam vs hybrid for hot sleepers']
+  };
+  function val(name) { var el = form.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+  function label(x) { for (var i = 0; i < LABELS.length; i++) { if (x < LABELS[i][0]) return LABELS[i][1]; } return 'Extra-firm'; }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var err = document.getElementById('calc-error');
+    var raw = parseFloat(document.getElementById('weight').value);
+    var unit = val('unit'), pos = val('position');
+    var lbs = unit === 'kg' ? raw * 2.20462 : raw;
+    if (!raw || lbs < 60 || lbs > 700) { err.textContent = 'Please enter a body weight between ' + (unit === 'kg' ? '27 and 318 kg' : '60 and 700 lbs') + '.'; err.classList.add('show'); return; }
+    if (!pos) { err.textContent = 'Please choose your main sleep position.'; err.classList.add('show'); return; }
+    err.classList.remove('show');
+    var feel = val('feel'), pain = val('pain'), temp = val('temp'), partner = val('partner');
+
+    // firmness score
+    var s = BASE[pos];
+    if (lbs < 130) s -= 1; else if (lbs > 300) s += 1.5; else if (lbs > 230) s += 1;
+    if (feel === 'soft') s -= 1; else if (feel === 'firm') s += 1;
+    if (pain === 'shoulder') s -= 0.5;
+    if (pain === 'back') { if (s < 5.5) s += 0.5; else if (s > 7) s -= 0.5; }
+    s = Math.max(3, Math.min(9, s));
+    var lo = Math.max(1, Math.round(s - 0.5)), hi = Math.min(10, lo + 1);
+
+    // construction lean (positive = hybrid)
+    var h = 0, reasons = { hybrid: [], foam: [] };
+    if (temp === 'hot') { h += 2; reasons.hybrid.push('you sleep hot and coils move more air'); }
+    if (temp === 'cold') { h -= 1; reasons.foam.push('you sleep cold, so foam\'s warmth is a plus'); }
+    if (lbs > 230) { h += 2; reasons.hybrid.push('coils give firmer hip support and last longer above 230 lbs'); }
+    if (lbs < 130) { h -= 1; reasons.foam.push('lighter bodies get the most contouring from foam'); }
+    if (pos === 'stomach' || pos === 'back') { h += 1; reasons.hybrid.push('coils keep the hips level in your position'); }
+    if (pos === 'combo') { h += 1; reasons.hybrid.push('a responsive surface makes changing positions easier'); }
+    if (pos === 'side') { h -= 1; reasons.foam.push('foam cushions the shoulder and hip well'); }
+    if (partner === 'light') { h -= 2; reasons.foam.push('foam isolates a partner\'s movement best'); }
+    if (feel === 'soft') { h -= 1; reasons.foam.push('you like to sink in'); }
+    if (feel === 'firm') { h += 1; reasons.hybrid.push('you like to sleep on top of the bed'); }
+    if (pain === 'shoulder') { h -= 1; reasons.foam.push('foam relieves shoulder and hip pressure'); }
+
+    var type, why;
+    if (h >= 2) { type = 'Best match: Hybrid'; why = 'A hybrid suits you because ' + reasons.hybrid.slice(0, 3).join(', ') + '.'; }
+    else if (h <= -2) { type = 'Best match: Memory foam'; why = 'Memory foam suits you because ' + reasons.foam.slice(0, 3).join(', ') + '.'; }
+    else { type = 'Either type works'; why = 'Your answers are balanced. Let budget and feel decide: memory foam costs less and hugs more; a hybrid is cooler and bouncier.'; }
+
+    var tips = [];
+    if (pos === 'side' || pain === 'shoulder') tips.push('Look for at least 3 inches of soft foam (or latex) above the support core.');
+    if (lbs > 230) tips.push('Choose a mattress at least 12 inches thick, and check the warranty\'s weight terms.');
+    if (temp === 'hot') tips.push('Pick a breathable cover and avoid plastic-backed mattress protectors.');
+    if (pos === 'stomach') tips.push('Avoid thick, soft pillow tops: they let the hips sag.');
+    if (pain === 'back') tips.push('With back pain, don\'t go firmer than you need: in clinical trials, medium-firm beat very firm.');
+    tips.push('Buy with a sleep trial of 100+ nights; firmness labels vary between brands.');
+
+    var link = lbs > 230 ? PAGE.heavy : (pain === 'back' ? PAGE.back : (temp === 'hot' ? PAGE.hot : (pos === 'side' ? PAGE.side : null)));
+
+    document.getElementById('r-number').textContent = lo + '\u2013' + hi + ' / 10';
+    document.getElementById('r-label').textContent = label((lo + hi) / 2);
+    var r = document.getElementById('r-range');
+    r.style.left = ((lo - 1) / 9 * 100) + '%';
+    r.style.width = Math.max(6, (hi - lo) / 9 * 100) + '%';
+    document.getElementById('r-type').textContent = type;
+    document.getElementById('r-why').textContent = why;
+    var ul = document.getElementById('r-tips'); ul.innerHTML = '';
+    tips.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
+    var lp = document.getElementById('r-link');
+    lp.innerHTML = link ? 'Read more: <a href="' + link[0] + '">' + link[1] + '</a> &middot; or take the <a href="/">full 7-question quiz</a>.' : 'Want a deeper match? Take the <a href="/">full 7-question quiz</a>.';
+    var res = document.getElementById('calc-result');
+    res.classList.add('show');
+    res.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>

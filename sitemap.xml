@@ -11,13 +11,48 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.foamvshybrid.com/firmness-calculator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.foamvshybrid.com/memory-foam-vs-hybrid-side-sleepers</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.foamvshybrid.com/memory-foam-vs-hybrid-heavy-people</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.foamvshybrid.com/memory-foam-vs-hybrid-back-pain</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.foamvshybrid.com/memory-foam-vs-hybrid-hot-sleepers</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.foamvshybrid.com/about</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.foamvshybrid.com/methodology</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://www.foamvshybrid.com/privacy</loc>
     <lastmod>2026-12-11</lastmod>
-    <priority>0.3</priority>
+    <priority>0.2</priority>
   </url>
   <url>
     <loc>https://www.foamvshybrid.com/terms</loc>
     <lastmod>2026-12-11</lastmod>
-    <priority>0.3</priority>
+    <priority>0.2</priority>
   </url>
 </urlset>

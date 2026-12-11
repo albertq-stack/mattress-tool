@@ -156,6 +156,11 @@
             .brand-card-actions { flex-direction: column; }
             .brand-btn { width: 100%; justify-content: center; }
         }
+            @media (max-width: 760px) { .nav-text { display: none; } }
+        .sleeper-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 18px 0 8px; text-align: left; }
+        .sleeper-grid a { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 14px 16px; text-decoration: none; color: #1e293b; font-weight: 700; transition: border-color .15s, transform .15s; }
+        .sleeper-grid a span { display: block; font-weight: 500; color: #64748b; font-size: .9rem; }
+        .sleeper-grid a:hover { border-color: var(--primary); transform: translateY(-2px); }
     </style>
 </head>
 <body>
@@ -163,7 +168,8 @@
 <nav>
     <a href="/" class="logo">FoamVsHybrid</a>
     <div style="display: flex; gap: 24px; align-items: center;">
-        <a href="/guide" style="color: var(--secondary); text-decoration: none; font-weight: 600; transition: color 0.2s;">Guide</a>
+        <a href="/guide" class="nav-text" style="color: var(--secondary); text-decoration: none; font-weight: 600; transition: color 0.2s;">Guide</a>
+        <a href="/firmness-calculator" class="nav-text" style="color: var(--secondary); text-decoration: none; font-weight: 600; transition: color 0.2s;">Firmness Calculator</a>
         <a href="/" style="background: var(--primary); color: white; padding: 10px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; transition: background 0.2s;">Take Quiz</a>
     </div>
 </nav>
@@ -304,15 +310,28 @@
     <h3 style="font-size: 1.25rem; margin: 24px 0 8px; text-align: left;">How the quiz decides</h3>
     <p>Each answer nudges your score toward foam or hybrid. Sleeping hot, weighing more, preferring a firm "on top" feel and needing edge support push toward a hybrid; side sleeping, a deep-sink preference and an easily disturbed partner push toward memory foam. Your answers never leave your browser. For the full breakdown, including price ranges and a side-by-side table, read the guide below.</p>
     <div style="margin-top: 40px; padding: 30px; background: linear-gradient(135deg, #eff6ff 0%, #f3e8ff 100%); border-radius: 16px; text-align: center;">
-        <h3 style="font-size: 1.5rem; margin-bottom: 16px; color: #1e293b;">Want to Learn More?</h3>
-        <p style="margin-bottom: 20px; color: #64748b;">Read our comprehensive guide comparing Memory Foam and Hybrid mattresses in detail.</p>
-        <a href="/guide" style="background: var(--primary); color: white; padding: 14px 32px; border-radius: 12px; text-decoration: none; font-weight: 700; display: inline-block; transition: all 0.2s;">Read Complete Guide →</a>
+        <h3 style="font-size: 1.5rem; margin-bottom: 8px; color: #1e293b;">Guides for your situation</h3>
+        <p style="margin-bottom: 8px; color: #64748b;">Each guide has a short quiz focused on that sleeper type.</p>
+        <div class="sleeper-grid">
+            <a href="/memory-foam-vs-hybrid-side-sleepers">Foam vs Hybrid for Side Sleepers<span>Shoulder &amp; hip relief</span></a>
+            <a href="/memory-foam-vs-hybrid-heavy-people">Foam vs Hybrid for Heavy People<span>Support above 230 lbs</span></a>
+            <a href="/memory-foam-vs-hybrid-back-pain">Foam vs Hybrid for Back Pain<span>What the research says</span></a>
+            <a href="/memory-foam-vs-hybrid-hot-sleepers">Foam vs Hybrid for Hot Sleepers<span>Which sleeps cooler</span></a>
+        </div>
+        <p style="margin: 18px 0 0;"><a href="/guide" style="background: var(--primary); color: white; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-weight: 700; display: inline-block; margin: 4px;">Read the complete guide →</a> <a href="/firmness-calculator" style="background: white; color: var(--primary); border: 2px solid var(--primary); padding: 12px 26px; border-radius: 12px; text-decoration: none; font-weight: 700; display: inline-block; margin: 4px;">Firmness calculator</a></p>
     </div>
 </section>
 
 <footer>
     <div class="footer-nav">
         <a href="/guide">Guide</a>
+        <a href="/firmness-calculator">Firmness Calculator</a>
+        <a href="/memory-foam-vs-hybrid-side-sleepers">Side Sleepers</a>
+        <a href="/memory-foam-vs-hybrid-heavy-people">Heavy People</a>
+        <a href="/memory-foam-vs-hybrid-back-pain">Back Pain</a>
+        <a href="/memory-foam-vs-hybrid-hot-sleepers">Hot Sleepers</a>
+        <a href="/about">About</a>
+        <a href="/methodology">Methodology</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms &amp; Conditions</a>
     </div>
